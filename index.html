@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 사천에어쇼 리캡 (비공식)</title>
+<meta name="description" content="2026년 10월 22일부터 25일까지, 사천에어쇼 나흘을 돌아보는 비공식 개인 작업.">
+<meta name="theme-color" content="#11295e">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 사천에어쇼 리캡 (비공식)">
+<meta property="og:description" content="2026년 10월 22일부터 25일까지, 사천에어쇼 나흘을 돌아보는 비공식 개인 작업.">
+<meta property="og:url" content="https://kkiru27.github.io/sacheon-airshow-2026/">
+<meta property="og:image" content="https://kkiru27.github.io/sacheon-airshow-2026/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script defer src="jets.js"></script>
+<script defer src="sky.js"></script>
+<script defer src="scenes.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<!-- 편대 연기 색. 0번과 8번이 같이 쓴다. 숨겨지는 그림 안에 두면 8번에서 사라진다. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="smoke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs></svg>
+<main>
+
+<!-- 0번과 1번이 함께 쓰는 하늘. 움직임이 켜지면 이 안의 캔버스가 기체를 그린다(sky.js). -->
+<div class="sky">
+<div class="sky-bed" aria-hidden="true"><div class="sky-layer"><img src="img/sky-cobalt.webp" width="1024" height="1536" alt=""><i></i><canvas></canvas></div></div>
+
+<!-- 0. 오프닝 -->
+<section class="opening" id="s0">
+  <div class="opening-art"><svg viewBox="-180 -150 360 460" aria-hidden="true">
+    <g class="formation" data-formation data-smoke="230"></g>
+  </svg></div>
+  <div class="wrap opening-text">
+    <h1><span>2026</span> 사천에어쇼</h1>
+    <p class="lead">10.22 목 – 10.25 일<br>사천비행장 일원</p>
+    <p class="unofficial">비공식 개인 작업입니다. 주최 측과 관계가 없습니다.</p>
+  </div>
+</section>
+
+<!-- 1. 22일 -->
+<section class="open-sky" id="s1">
+  <div class="wrap intro">
+    <p class="day">22일 목요일</p>
+    <h2>하늘이 열린 날</h2>
+    <p class="lead">개막식에서 공군 항공기 20여 대가 축하비행을 했다. 등장한 순서대로 다시 띄운다.</p>
+    <p class="note">기종을 알아보기 위한 그림입니다. 실제 대수와 편대 모양, 크기 비율은 다릅니다.</p>
+  </div>
+  <div class="track">
+    <ol class="stage waves">
+      <li class="wave">
+        <div class="art"><svg viewBox="-180 -220 360 440" aria-hidden="true"><g class="craft"><use href="shared/aircraft.svg#f16" x="-95" y="-95" width="190" height="190"/></g></svg></div>
+        <div class="cap"><h3>RF-16</h3></div>
+      </li>
+      <li class="wave">
+        <div class="art"><svg viewBox="-180 -220 360 440" aria-hidden="true"><g class="craft"><use href="shared/aircraft.svg#kc330" x="-140" y="-150" width="280" height="280"/><use href="shared/aircraft.svg#f16" x="-155" y="75" width="76" height="76"/><use href="shared/aircraft.svg#f16" x="79" y="75" width="76" height="76"/></g></svg></div>
+        <div class="cap"><h3>KC-330</h3><p>KF-16이 호위했다.</p></div>
+      </li>
+      <li class="wave">
+        <div class="art"><svg viewBox="-180 -220 360 440" aria-hidden="true"><g class="craft"><use href="shared/aircraft.svg#f35a" x="-100" y="-100" width="200" height="200"/></g></svg></div>
+        <div class="cap"><h3>F-35A</h3></div>
+      </li>
+      <li class="wave">
+        <div class="art"><img src="shared/trail-spiral.svg" alt=""></div>
+        <div class="cap"><h3>F-15K</h3><p>행사장 중앙 상공에서 연속 360도 상승 회전을 하고 플레어를 쐈다.</p></div>
+      </li>
+      <li class="wave">
+        <div class="art"><svg viewBox="-180 -220 360 440" aria-hidden="true"><g class="craft"><use href="shared/aircraft.svg#kf21" x="-160" y="-140" width="185" height="185"/><use href="shared/aircraft.svg#t50" x="20" y="-10" width="145" height="145"/></g></svg></div>
+        <div class="cap"><h3>KF-21 · FA-50</h3></div>
+      </li>
+      <li class="wave">
+        <div class="art"><svg viewBox="-180 -220 360 440" aria-hidden="true"><g class="craft"><g data-formation data-smoke="170" transform="translate(0 -30)"></g></g></svg></div>
+        <div class="cap"><h3>블랙이글스</h3><p>이어서 T-50B 8대 편대가 곡예비행을 펼쳤다.</p></div>
+      </li>
+      <li class="wave">
+        <div class="art"><img src="shared/trail-heart.svg" alt=""></div>
+        <div class="cap"><h3>하늘에 그린 하트</h3></div>
+      </li>
+      <li class="wave">
+        <div class="art"><img src="shared/trail-taegeuk.svg" alt=""></div>
+        <div class="cap"><h3>그리고 태극문양</h3></div>
+      </li>
+    </ol>
+  </div>
+</section>
+</div>
+
+<!-- 2. 23일 -->
+<section class="second-day" id="s2">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="day">23일 금요일</p>
+      <h2>이튿날도 예정대로</h2>
+      <p class="lead">예정된 비행공연이 정상 진행됐다.</p>
+    </div>
+    <div>
+      <h3 class="list-title">23일 편성 프로그램</h3>
+      <ul class="program">
+        <li>T-50</li><li>KT-1</li><li>MAH</li><li>호주 폴 베넷 곡예비행</li><li>고공강하</li><li>전투탐색구조</li>
+      </ul>
+      <p class="note">편성표를 옮긴 목록입니다. 종목별 실제 비행 기록은 확인하지 못했습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3번과 4번을 묶는다. 움직임이 켜지면 관람객 화면이 멈춘 채로 먹구름이 위에서 내려와 덮는다. -->
+<div class="weather">
+<!-- 3. 관람객 -->
+<section class="visitors" id="s3">
+  <div class="wrap">
+    <h2>나흘의 관람객</h2>
+    <p class="total"><span data-count="24.3" data-format="man">24만 3천</span> 명</p>
+    <ol class="bars">
+      <li style="--v:8"><div class="col"><div class="head"><b>8만</b><svg aria-hidden="true"><use href="shared/aircraft.svg#t50"/></svg></div><div class="bar"></div></div><span class="date">22일 목</span></li>
+      <li style="--v:10"><div class="col"><div class="head"><b>10만</b><svg aria-hidden="true"><use href="shared/aircraft.svg#t50"/></svg></div><div class="bar"></div></div><span class="date">23일 금</span></li>
+      <li class="low" style="--v:3.3"><div class="col"><div class="head"><b>3만 3천</b><svg aria-hidden="true"><use href="shared/aircraft.svg#t50"/></svg></div><div class="bar"></div></div><span class="date">24일 토</span></li>
+      <li class="low" style="--v:3"><div class="col"><div class="head"><b>3만</b><svg aria-hidden="true"><use href="shared/aircraft.svg#t50"/></svg></div><div class="bar"></div></div><span class="date">25일 일</span></li>
+    </ol>
+    <p class="lead turn">토요일, 막대가 낮아진다.</p>
+  </div>
+  <canvas class="crowd" data-crowd="day" aria-hidden="true"></canvas>
+</section>
+
+<!-- 4. 비 -->
+<section class="rain" id="s4">
+  <div class="track">
+    <div class="stage">
+      <div class="cloud" aria-hidden="true"><img loading="lazy" decoding="async" src="img/cloud-front.webp" width="1024" height="1536" alt=""></div>
+      <canvas class="drops" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="day">24일 토요일 · 25일 일요일</p>
+        <h2>주말, 하늘이 멈췄다</h2>
+        <p class="lead">24일은 비로 오전과 오후 비행공연이 모두 취소됐다. 25일 비행공연도 전면 취소됐다.</p>
+        <ul class="board">
+          <li><span class="when">24일</span><span class="what">블랙이글스</span><span class="status"><b>취소</b></span></li>
+          <li><span class="when">24일</span><span class="what">시범비행</span><span class="status"><b>취소</b></span></li>
+          <li><span class="when">24일</span><span class="what">수송기 탑승체험</span><span class="status"><b>취소</b></span></li>
+          <li><span class="when">25일</span><span class="what">비행공연 전체</span><span class="status"><b>취소</b></span></li>
+        </ul>
+      </div>
+      <div class="wet" aria-hidden="true"><img loading="lazy" decoding="async" src="img/wet-apron.webp" width="1024" height="1536" alt=""><canvas></canvas></div>
+    </div>
+  </div>
+  <!-- 젖은 주기장이 아래로 갈수록 밝아지며 5번의 땅으로 이어진다 -->
+  <div class="drying">
+    <img loading="lazy" decoding="async" src="img/wet-apron.webp" width="1024" height="1536" alt="" aria-hidden="true">
+    <div class="wrap still reveal">
+      <p class="big">지상 전시와 체험은 주말에도 계속 운영됐다.</p>
+      <p class="lead">비에 대비한 1,200석 규모의 실내 쉼터 겸 식당도 운영됐다.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- 5. 땅 -->
+<section class="ground" id="s5">
+  <div class="wrap">
+    <h2>땅 위의 항공기</h2>
+    <p class="lead">22일 현장 보도에 나온 지상 전시 기종이다.</p>
+    <ul class="apron">
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#rq4b"/></svg><span>RQ-4B</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#t50"/></svg><span>TA-50</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#f35a"/></svg><span>F-35A</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#kf21"/></svg><span>KF-21</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#buhwal"/></svg><span>부활호</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#f5"/></svg><span>제공호</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#kt1"/></svg><span>KT-1 웅비</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#p8a"/></svg><span>P-8A 포세이돈</span></li>
+      <li><svg aria-hidden="true"><use href="shared/aircraft.svg#f16"/></svg><span>미 공군 F-16</span></li>
+    </ul>
+    <p class="note">위에서 본 모습을 단순하게 그렸습니다. 기종 사이의 크기 비율은 실제와 다릅니다.</p>
+  </div>
+</section>
+
+<!-- 6. GADEX -->
+<section class="gadex" id="s6">
+  <i class="side"></i><i class="side"></i>
+  <div class="wrap">
+    <h2>GADEX, 올해 처음 열렸다</h2>
+    <p class="lead">에어쇼와 함께 열린 우주항공방위산업전이다.</p>
+    <ul class="figures">
+      <li><p class="num"><span data-count="130">130</span><small>개</small></p><p>참가 기업·기관<br>국내 108, 해외 22</p></li>
+      <li><p class="num"><span data-count="283">283</span><small>개</small></p><p>부스</p></li>
+      <li><p class="num"><span data-count="756">756</span><small>건</small></p><p>수주 상담</p></li>
+      <li class="wide"><p class="num"><small>약</small><span data-count="199">199</span><small>억 달러</small></p><p><strong>수주 상담액</strong> (26조 원). 계약액이 아니라 상담한 금액이다.</p></li>
+      <li><p class="num"><span data-count="7">7</span><small>건</small></p><p>계약</p></li>
+      <li><p class="num"><span data-count="17">17</span><small>건</small></p><p>MOU</p></li>
+      <li><p class="num"><span data-count="90">90</span><small>명</small></p><p>미국·일본 등 17개국<br>해외 공군대표단</p></li>
+    </ul>
+    <p class="note">상담·계약·MOU 실적은 경남도 10월 29일 발표 기준입니다.</p>
+    <canvas class="expo" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<!-- 7번과 8번이 함께 쓰는 하늘. 움직임이 켜지면 이 안의 캔버스가 기체를 그린다(scenes.js). -->
+<div class="homeward">
+<div class="sky-bed home-bed" aria-hidden="true"><div class="sky-layer home-layer"><img loading="lazy" decoding="async" src="img/sky-clearing.webp" width="1024" height="1536" alt=""><b></b><img loading="lazy" decoding="async" src="img/sky-cobalt.webp" width="1024" height="1536" alt=""><canvas></canvas></div></div>
+
+<!-- 7. 귀환 -->
+<section class="return" id="s7">
+  <div class="track">
+    <div class="stage">
+      <div class="backdrop" aria-hidden="true"><img loading="lazy" decoding="async" src="img/sky-clearing.webp" width="1024" height="1536" alt=""></div>
+      <div class="wrap">
+        <p class="day">25일 일요일 오후</p>
+        <h2>8대가 돌아간다</h2>
+        <p class="lead">공연이 취소된 뒤, 블랙이글스 8대가 오후 2시 25분부터 약 10분 동안 차례로 복귀했다.</p>
+        <p class="lead">사천시장과 관람객이 손을 흔들어 배웅했다.</p>
+      </div>
+      <div class="leaving"><svg viewBox="-180 -220 360 440" aria-hidden="true"></svg></div>
+      <canvas class="crowd" data-crowd="dusk" aria-hidden="true"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 엔딩 -->
+<section class="ending" id="s8">
+  <div class="track">
+  <div class="stage">
+  <div class="backdrop" aria-hidden="true"><img loading="lazy" decoding="async" src="img/sky-cobalt.webp" width="1024" height="1536" alt=""></div>
+  <div class="wrap">
+    <h2><span>2028,</span> 다음 사천의 하늘에서</h2>
+    <p class="lead">사천시는 자체평가회를 거쳐 2년 뒤 한 단계 더 성숙한 행사로 준비하겠다고 밝혔다.</p>
+  </div>
+  <div class="ending-art"><svg viewBox="-180 -110 360 320" aria-hidden="true"><g class="formation" data-formation data-smoke="130"></g></svg></div>
+  </div>
+  </div>
+  <footer class="wrap">
+    <p>이 페이지는 비공식 개인 작업입니다. 공군, 사천시, 에어쇼 주최 측과 관계가 없습니다.</p>
+    <h3>출처</h3>
+    <ul class="sources">
+      <li><a href="https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=11909">문화체육관광부: 기간, 장소</a></li>
+      <li><a href="https://kookbang.dema.mil.kr/newsWeb/m/20261023/6/ATCE_CTGR_0010050000/view.do">국방일보: 22일 축하비행, 지상 전시</a></li>
+      <li><a href="https://news.knn.co.kr/news/article/193515">KNN: 하트와 태극문양</a></li>
+      <li><a href="https://www.wikitree.co.kr/articles/1168190">위키트리: 블랙이글스 편대</a></li>
+      <li><a href="https://airshow.sacheon.go.kr/program/airshow.php?code=airshow&amp;page=1">사천에어쇼 누리집: 23일 편성</a></li>
+      <li><a href="https://www.ytn.co.kr/_ln/0101_202609071401137873">YTN: 23일 편성</a></li>
+      <li><a href="https://www.kpinews.kr/newsView/1065589003731771">KPI뉴스: 관람객 수, 주말 운영</a></li>
+      <li><a href="https://nwww.newsis.com/view/NISX20261024_0003839511">뉴시스: 24일 비행공연 취소</a></li>
+      <li><a href="https://view.asiae.co.kr/article/2026102516322465387">아시아경제: 23일 진행, 25일 취소와 복귀</a></li>
+      <li><a href="https://www.news4000.com/news/articleView.html?idxno=58543">news4000.com: 실내 쉼터, 다음 행사</a></li>
+      <li><a href="https://biz.heraldcorp.com/article/10904860">헤럴드경제: GADEX 참가 규모</a></li>
+      <li><a href="https://www.seoulz.com/news/inaugural-gadex-reports-19-9-billion-order-consultations">seoulz.com: GADEX 참가 규모</a></li>
+      <li><a href="https://supple.kr/news/cmvtbombwuluxm5vujorouxt1">supple.kr: GADEX 성과, 해외 공군대표단</a></li>
+    </ul>
+  </footer>
+</section>
+</div>
+
+</main>
+</body>
+</html>

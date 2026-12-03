@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -220 360 440">
+<!-- 태극문양. 바깥 원의 위·아래 반원과 가운데 곡선. pathLength=1 이라 stroke-dashoffset 1→0 으로 그려진다. data-trail 이 같은 선 3겹이 연기 한 줄이다. -->
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path data-trail="0" pathLength="1" stroke-width="17" stroke-opacity="0.16" d="M-108.2 -72.1A130 130 0 0 1 108.2 72.1"/>
+<path data-trail="0" pathLength="1" stroke-width="10" stroke-opacity="0.3" d="M-108.2 -72.1A130 130 0 0 1 108.2 72.1"/>
+<path data-trail="0" pathLength="1" stroke-width="4" stroke-opacity="0.85" d="M-108.2 -72.1A130 130 0 0 1 108.2 72.1"/>
+<path data-trail="1" pathLength="1" stroke-width="17" stroke-opacity="0.16" d="M-108.2 -72.1A130 130 0 0 0 108.2 72.1"/>
+<path data-trail="1" pathLength="1" stroke-width="10" stroke-opacity="0.3" d="M-108.2 -72.1A130 130 0 0 0 108.2 72.1"/>
+<path data-trail="1" pathLength="1" stroke-width="4" stroke-opacity="0.85" d="M-108.2 -72.1A130 130 0 0 0 108.2 72.1"/>
+<path data-trail="2" pathLength="1" stroke-width="17" stroke-opacity="0.16" d="M-108.2 -72.1A65 65 0 0 0 0 0A65 65 0 0 1 108.2 72.1"/>
+<path data-trail="2" pathLength="1" stroke-width="10" stroke-opacity="0.3" d="M-108.2 -72.1A65 65 0 0 0 0 0A65 65 0 0 1 108.2 72.1"/>
+<path data-trail="2" pathLength="1" stroke-width="4" stroke-opacity="0.85" d="M-108.2 -72.1A65 65 0 0 0 0 0A65 65 0 0 1 108.2 72.1"/>
+</g>
+</svg>

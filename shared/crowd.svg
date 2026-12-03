@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- 관람객 실루엣. person 과 arm 을 같은 위치에 겹쳐 쓰고, arm 은 어깨(15,44)를 축으로 돌린다. -->
+<symbol id="person" viewBox="0 0 60 120" overflow="visible"><g fill="currentColor"><circle cx="30" cy="22" r="11"/><path d="M10 120V52Q10 36 26 36H34Q50 36 50 52V120Z"/></g></symbol>
+<symbol id="arm" viewBox="0 0 60 120" overflow="visible"><path d="M15 46L5 20L9 -6" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>

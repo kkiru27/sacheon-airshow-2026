@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -220 360 440">
+<!-- 하트. 위 가운데에서 좌우로 갈라져 아래에서 만난다. pathLength=1 이라 stroke-dashoffset 1→0 으로 그려진다. data-trail 이 같은 선 3겹이 연기 한 줄이다. -->
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path data-trail="0" pathLength="1" stroke-width="17" stroke-opacity="0.16" d="M0 -70C-30 -150 -145 -140 -145 -45C-145 40 -45 85 0 145"/>
+<path data-trail="0" pathLength="1" stroke-width="10" stroke-opacity="0.3" d="M0 -70C-30 -150 -145 -140 -145 -45C-145 40 -45 85 0 145"/>
+<path data-trail="0" pathLength="1" stroke-width="4" stroke-opacity="0.85" d="M0 -70C-30 -150 -145 -140 -145 -45C-145 40 -45 85 0 145"/>
+<path data-trail="1" pathLength="1" stroke-width="17" stroke-opacity="0.16" d="M0 -70C30 -150 145 -140 145 -45C145 40 45 85 0 145"/>
+<path data-trail="1" pathLength="1" stroke-width="10" stroke-opacity="0.3" d="M0 -70C30 -150 145 -140 145 -45C145 40 45 85 0 145"/>
+<path data-trail="1" pathLength="1" stroke-width="4" stroke-opacity="0.85" d="M0 -70C30 -150 145 -140 145 -45C145 40 45 85 0 145"/>
+</g>
+</svg>
